@@ -23,55 +23,54 @@ Look at ruleset and config before instantiating a game
  - Load data faster
 
 **Testing results**
+ - l1_neurons
+ - l2_neurons
 
-l1_neurons
-l2_neurons
-
-Alphalike model
-blocks
-pooling_blocks
-filters
-cpool
-dropout
+ - Alphalike model
+ - blocks
+ - pooling_blocks
+ - filters
+ - cpool
+ - dropout
     - 0 < 0.25 > 0.4
-kernels=1,
-o_side_neurons=16,
-value_head_neurons=16,
+ - kernels=1,
+ - o_side_neurons=16,
+ - value_head_neurons=16,
 
-augment_data
+ - augment_data
     - True > False
-learning_rate
+ - learning_rate
     - When training on a single set ??? (Don't know how to change in keras after initialization)
-loss_weights
-epochs
-batch_size
+ - loss_weights
+ - epochs
+ - batch_size
 
-save_all
+ - save_all
     - False > True
 
-use_playout_cap_randomization=
-playout_cap_chance=
-playout_cap_mult=
+ - use_playout_cap_randomization=
+ - playout_cap_chance=
+ - playout_cap_mult=
 
-use_dirichlet_noise
-DIRICHLET_ALPHA
-DIRICHLET_S
+ - use_dirichlet_noise
+ - DIRICHLET_ALPHA
+ - DIRICHLET_S
     - 'DIRICHLET_ALPHA' == 0.01: 10 > 50
-DIRICHLET_EXPLORATION
-use_dirichlet_s
+ - DIRICHLET_EXPLORATION
+ - use_dirichlet_s
 
-FpuStrategy
-    'reduction' > absolute
-FpuValue
-    'reduction': 0.4 ~= 0.2 > 0.0
+ - FpuStrategy
+   - 'reduction' > absolute
+ - FpuValue
+    - 'reduction': 0.4 ~= 0.2 > 0.0
 
-use_forced_playouts_and_policy_target_pruning
-CForcedPlayout
+ - use_forced_playouts_and_policy_target_pruning
+ - CForcedPlayout
 
-use_root_softmax
-RootSoftmaxTemp
+ - use_root_softmax
+ - RootSoftmaxTemp
 
-CPUCT
+ - CPUCT
 
 Miscellaneous
  - With 10 layers, 16 filters is max number of filters before inference time scales
