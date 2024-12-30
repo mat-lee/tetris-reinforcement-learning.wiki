@@ -1,26 +1,25 @@
-**Bugs**
- - Fix fake t spins
+**Good habits:**
+Look at ruleset and config before instantiating a game
 
 **Todo:**
- - FIX LOSS
+ - Investigate loss
  - Fix reduction fpu if node is root and dirichlet noise is on
  - Clean up code
  - To main, add switch boards and visualize AI moves
  - Add chance nodes/address randomness in MCTS
- - Investigate combo not sending the correct number of lines (?)
- - Test parameters
  - Finish pytorch merger, clean up merge code
  - Encoding garbage into the neural network/MCTS (Open loop MCTS)
  - Keep implementing katago strategies (read appendix)
      - Variable board sizes
      - Use monte carlo graph search
  - Update model architecture
- - Change how/how much data is used for training
+ - Adjust how/how much data is used for training
+ - Test parameters
  - Stop tensorflow prints
 
 **Areas of optimization:**
  - Generating move matrix
- - Switching to pytorch (?)
+ - Fully switching to pytorch (?)
  - Load data faster
 
 **Testing results**
@@ -94,15 +93,10 @@ Data:
  - Added pieces % 7 to data
 
 Models:
-4.9 - Increased data window length
-5.0 - Faulty: Switched to S2 Ruleset: 
- - Created base_nn, a copy of alpha_same but uses 1.7 policy size
- - Switched networks
-   - alpha_same -> base_nn
-5.1 - Valid: Fixed flip_color bug, Removed policy from loss weights, turned off dirichlet alpha, playout cap randomization, and forced policy target pruning
-5.2 - Readded policy to loss_weights, turned on dirichlet alpha, playout cap randomizatinol, and forced policy target pruning
-
-
-
-
- When you instantiate a game, set the ruleset
+ - 4.9 - Increased data window length
+ - 5.0 - Faulty: Switched to S2 Ruleset: 
+   - Created base_nn, a copy of alpha_same but uses 1.7 policy size
+   - Switched networks
+     - alpha_same -> base_nn
+ - 5.1 - Valid: Fixed flip_color bug, Removed policy from loss weights, turned off dirichlet alpha, playout cap randomization, and forced policy target pruning
+ - 5.2 - Readded policy to loss_weights, turned on dirichlet alpha, playout cap randomizatinol, and forced policy target pruning
