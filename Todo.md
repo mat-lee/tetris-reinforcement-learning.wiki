@@ -90,6 +90,7 @@ Data:
  - Changed algorithm used
    - faster-but-loss -> brute-force
  - Added pieces % 7 to data
+1.8 - No changes
 
 Models:
  - 4.9 - Increased data window length
