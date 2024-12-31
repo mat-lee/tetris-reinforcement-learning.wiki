@@ -1,6 +1,3 @@
-**Good habits:**
-Look at ruleset and config before instantiating a game
-
 **Todo:**
  - Investigate loss
  - Fix reduction fpu if node is root and dirichlet noise is on
