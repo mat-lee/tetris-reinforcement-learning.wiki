@@ -49,4 +49,5 @@ Models:
    - Switched networks
      - alpha_same -> base_nn
  - 5.1 - Valid: Fixed flip_color bug, Removed policy from loss weights, turned off dirichlet alpha, playout cap randomization, and forced policy target pruning
- - 5.2 - Readded policy to loss_weights, turned on dirichlet alpha, playout cap randomizatinol, and forced policy target pruning
+ - 5.2 - Readded policy to loss_weights, turned on dirichlet alpha, playout cap randomization, and forced policy target pruning
+ - 5.3 - Changed loss weights from [1, 1] to [1, 19/Policy size], changed dirichlet alpha from 0.003 to 0.0003
