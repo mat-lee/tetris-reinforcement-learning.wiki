@@ -54,3 +54,8 @@ Models:
  - 5.3 - Faulty: Changed loss weights from [1, 1] to [1, 19/Policy size], changed dirichlet alpha from 0.003 to 0.0003
  - 5.4 - Faulty: Changed CPUCT to 60 and dropout to 0.4
  - 5.5 - Faulty: Changed dropout to 0.5, policy weight to 0.02, sets to train with to 2, CPUCT to 1, changed CPUCT formula
+
+Commits:
+Doesn't Work:
+ - Oct 4: 9b449fcc2d8aef1d6eadac20d02be19bb6d873c1
+
