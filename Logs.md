@@ -56,6 +56,6 @@ Models:
  - 5.5 - Faulty: Changed dropout to 0.5, policy weight to 0.02, sets to train with to 2, CPUCT to 1, changed CPUCT formula
 
 Commits:
-Doesn't Work:
- - Oct 4: 9b449fcc2d8aef1d6eadac20d02be19bb6d873c1
+ - Doesn't Work:
+   - Oct 4: 9b449fcc2d8aef1d6eadac20d02be19bb6d873c1
 
