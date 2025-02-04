@@ -56,14 +56,15 @@ Models:
  - 5.5 - Faulty: Changed dropout to 0.5, policy weight to 0.02, sets to train with to 2, CPUCT to 1, changed CPUCT formula
 
 Commits:
+Flip color didn't work, so in every commit I am commenting out flip_color = not flip_color, keeping it false
+
  - Doesn't Work:
    - Dec 10: 25463d4400aaff8cc78714e3471c6c9ed670a95a
    - Oct 26: ef632932e1778822fabf4f9f704a4c83eef53a82
    - Oct 15: 55dfcd98ba948b77b48c693fc1647ed2c421ad6a (Completely broken)
    - Oct 15: 40411ec86aaa3bf309e9092a4f059b6b8299fcec
    - Oct 9: b55a903014e37d467ab857fbcc7d7ef88067cda1 (Thought it did work before)
-   - Oct 1: 4d450b57336a383bd2ee9bc484336fe5ac39a1c3 (Thought it did work before)
  - Does work:
-   - Sep 29: b55d15e99c52dd380d3fcf1d5df03a527ba6c5bb (?)
+   - Oct 1: 4d450b57336a383bd2ee9bc484336fe5ac39a1c3 (Definitely works <- thought was broken <- thought worked)
+   - Sep 29: b55d15e99c52dd380d3fcf1d5df03a527ba6c5bb (Definitely works)
  - Looking at:
-   - Sep 29: b55d15e99c52dd380d3fcf1d5df03a527ba6c5bb
