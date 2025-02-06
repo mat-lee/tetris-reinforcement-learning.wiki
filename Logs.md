@@ -69,3 +69,4 @@ Flip color didn't work, so in every commit I am commenting out flip_color = not 
    - Oct 1: 4d450b57336a383bd2ee9bc484336fe5ac39a1c3 (Definitely works <- thought was broken <- thought worked)
    - Sep 29: b55d15e99c52dd380d3fcf1d5df03a527ba6c5bb (Definitely works)
  - Looking at:
+   - Oct 4: f81f03238b3d4a912ced6d6ff048a885544e3e78
