@@ -66,13 +66,13 @@ Flip color didn't work, so in every commit I am commenting out flip_color = not 
    - Oct 9: b55a903014e37d467ab857fbcc7d7ef88067cda1 (Completely broken <- thought was broken <- thought worked)
    - Oct 4: f81f03238b3d4a912ced6d6ff048a885544e3e78 (Completely Broken)
  - Does work:
-   - Oct 4: 9b449fcc2d8aef1d6eadac20d02be19bb6d873c1 (Definitely works)
+   - Oct 4: 9b449fcc2d8aef1d6eadac20d02be19bb6d873c1 (Definitely broken??? <- Definitely works)
    - Oct 1: 4d450b57336a383bd2ee9bc484336fe5ac39a1c3 (Definitely works <- thought was broken <- thought worked)
    - Sep 29: b55d15e99c52dd380d3fcf1d5df03a527ba6c5bb (Definitely works)
  - Looking at:
 
 DING DING DING THIS IS THE ONE: f81f03238b3d4a912ced6d6ff048a885544e3e78
 Possible sources of error:
- - Augment data
+ - Augment data (Nope)
  - Architecture
  - game_to_X
