@@ -79,4 +79,10 @@ The source of error:
 
 However, on 46e36212800080086fd14aea4312d34ace181ce2, augment data only works on True
 
-Commits with flip_color commented out and augment data as false
+Commits with augment data as false (and flip_color commented out):
+ - 46e36212800080086fd14aea4312d34ace181ce2 (broken)
+
+ - a699dbb33a8ef217a3a105fa9cf79a354d673178 (works when true, 
+
+Looking at: a699dbb33a8ef217a3a105fa9cf79a354d673178
+
