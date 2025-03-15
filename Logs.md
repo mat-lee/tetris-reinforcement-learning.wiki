@@ -1,6 +1,7 @@
 **Todo:**
  - Complete tetr.io season 2 code
  - Investigate loss
+ - Fix undo when human is 
  - Fix reduction fpu if node is root and dirichlet noise is on
  - Clean up code
  - To main, add switch boards and visualize AI moves
