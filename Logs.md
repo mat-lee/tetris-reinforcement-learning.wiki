@@ -82,8 +82,9 @@ However, on 46e36212800080086fd14aea4312d34ace181ce2, augment data only works on
 
 Commits with augment data as false (and flip_color commented out):
  - 46e36212800080086fd14aea4312d34ace181ce2 (broken)
+ - b55d15e99c52dd380d3fcf1d5df03a527ba6c5bb (broken)
 
- - a699dbb33a8ef217a3a105fa9cf79a354d673178 (works when true, 
+ - f0d7064f699749a1758e1b3d639681acc9d6ab2a (works)
+ - 213dba1ec8b1b07504ed4bbb12efc5d8aceb2d9c (works) 
 
-Looking at: a699dbb33a8ef217a3a105fa9cf79a354d673178
-
+Looking at: f0d7064f699749a1758e1b3d639681acc9d6ab2a
