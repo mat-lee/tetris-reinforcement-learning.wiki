@@ -87,4 +87,4 @@ Commits with augment data as false (and flip_color commented out):
  - f0d7064f699749a1758e1b3d639681acc9d6ab2a (works)
  - 213dba1ec8b1b07504ed4bbb12efc5d8aceb2d9c (works) 
 
-Looking at: c2d3bf88aa106b14d0e98a48e7d2da373fff5041
+Looking at: c2d3bf88aa106b14d0e98a48e7d2da373fff5041 (is broken subtly; doesn't improve after first)
