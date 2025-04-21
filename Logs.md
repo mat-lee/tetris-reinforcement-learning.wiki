@@ -1,3 +1,8 @@
+**Possible sources of error:**
+ - Data loading
+ - Architecture
+ - Check if number of games/learning rate matters
+
 **Todo:**
  - Complete tetr.io season 2 code
  - Investigate loss
@@ -68,7 +73,7 @@ Flip color didn't work, so in every commit I am commenting out flip_color = not 
 
    - Oct 4: 9b449fcc2d8aef1d6eadac20d02be19bb6d873c1 (Definitely broken??? x2 <- Definitely works)
    - Oct 3: 46e36212800080086fd14aea4312d34ace181ce2 (Definitely works)
-   - Oct 1: 4d450b57336a383bd2ee9bc484336fe5ac39a1c3 (Definitely broken <- Definitely works x2 <- thought was broken <- thought worked)
+   - Oct 1: 4d450b57336a383bd2ee9bc484336fe5ac39a1c3 (Definitely works x2 <- thought was broken <- thought worked)
    - Sep 30: 3a20ce2c290dec97a3b71a6691c9084b916f0b4e (Works x2)
    - Sep 29: b55d15e99c52dd380d3fcf1d5df03a527ba6c5bb (Definitely works x2)
  - Looking at:
@@ -94,3 +99,10 @@ Looking at: c2d3bf88aa106b14d0e98a48e7d2da373fff5041 (could be working slowly, c
  - 4d450b57336a383bd2ee9bc484336fe5ac39a1c3 (fully broken)
  
  - b55d15e99c52dd380d3fcf1d5df03a527ba6c5bb (works i think)
+
+TESTING COMMITS WITH SHORTER MAX_ITER AND GAMES:
+ - Broken:
+   - Oct 1: 4d450b57336a383bd2ee9bc484336fe5ac39a1c3
+ - Works:
+   -
+ - Looking at: f0d7064f699749a1758e1b3d639681acc9d6ab2a
