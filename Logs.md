@@ -103,6 +103,7 @@ Looking at: c2d3bf88aa106b14d0e98a48e7d2da373fff5041 (could be working slowly, c
 TESTING COMMITS WITH SHORTER MAX_ITER AND GAMES:
  - Broken:
    - Oct 1: 4d450b57336a383bd2ee9bc484336fe5ac39a1c3
+   - Sep 29: f0d7064f699749a1758e1b3d639681acc9d6ab2a (This makes no sense it should work)
  - Works:
    -
  - Looking at: f0d7064f699749a1758e1b3d639681acc9d6ab2a
