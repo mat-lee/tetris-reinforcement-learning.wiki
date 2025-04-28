@@ -107,3 +107,6 @@ TESTING COMMITS WITH SHORTER MAX_ITER AND GAMES:
  - Works:
    -
  - Looking at: f0d7064f699749a1758e1b3d639681acc9d6ab2a
+
+Testing commits normally without flip color and max_iter=80:
+ - Looking at: 46e36212800080086fd14aea4312d34ace181ce2
