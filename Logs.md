@@ -61,6 +61,27 @@ Models:
  - 5.4 - Faulty: Changed CPUCT to 60 and dropout to 0.4
  - 5.5 - Faulty: Changed dropout to 0.5, policy weight to 0.02, sets to train with to 2, CPUCT to 1, changed CPUCT formula
 
+Testing commits normally without flip color and with data augmentation:
+ - Broken: 
+   - Mar 14: 1eca07c1de7f090f07b3b2ef81d2dd1491848554
+
+ - Definitively works:
+   - Dec 19: 25463d4400aaff8cc78714e3471c6c9ed670a95a
+   - Oct 3: 46e36212800080086fd14aea4312d34ace181ce2
+   - Aug 14: 213dba1ec8b1b07504ed4bbb12efc5d8aceb2d9c
+
+ - Looking at:
+
+
+
+
+
+
+
+
+Old testing results; old tests were performed inconsistently and less meticulously
+----------------------------------
+
 Commits:
 Flip color didn't work, so in every commit I am commenting out flip_color = not flip_color, keeping it false
 
@@ -107,6 +128,3 @@ TESTING COMMITS WITH SHORTER MAX_ITER AND GAMES:
  - Works:
    -
  - Looking at: f0d7064f699749a1758e1b3d639681acc9d6ab2a
-
-Testing commits normally without flip color and max_iter=80:
- - Looking at: 46e36212800080086fd14aea4312d34ace181ce2
