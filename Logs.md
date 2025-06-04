@@ -61,6 +61,8 @@ Models:
  - 5.4 - Faulty: Changed CPUCT to 60 and dropout to 0.4
  - 5.5 - Faulty: Changed dropout to 0.5, policy weight to 0.02, sets to train with to 2, CPUCT to 1, changed CPUCT formula
 
+ - 5.7 - Works: Reverted back to 4.9, fixed flip color bug
+
 Testing commits normally without flip color and with data augmentation:
  - Broken: 
    - Mar 14: 1eca07c1de7f090f07b3b2ef81d2dd1491848554
