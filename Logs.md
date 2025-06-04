@@ -49,6 +49,8 @@ Data:
  - Added pieces % 7 to data
 1.8 - No changes
 
+2.0
+
 Models:
  - 4.9 - Increased data window length
  - 5.0 - Faulty: Switched to S2 Ruleset: 
@@ -62,6 +64,11 @@ Models:
  - 5.5 - Faulty: Changed dropout to 0.5, policy weight to 0.02, sets to train with to 2, CPUCT to 1, changed CPUCT formula
 
  - 5.7 - Works: Reverted back to 4.9, fixed flip color bug
+
+
+
+
+
 
 Testing commits normally without flip color and with data augmentation:
  - Broken: 
