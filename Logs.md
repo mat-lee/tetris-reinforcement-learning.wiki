@@ -4,22 +4,20 @@
  - Check if number of games/learning rate matters
 
 **Todo:**
- - Complete tetr.io season 2 code
  - Investigate loss
- - Fix undo when human is 
+ - Automatically remove ds store files
  - Fix reduction fpu if node is root and dirichlet noise is on
  - Clean up code
- - To main, add switch boards and visualize AI moves
+ - Add AI move visualization
  - Add chance nodes/address randomness in MCTS
  - Finish pytorch merger, clean up merge code
  - Encoding garbage into the neural network/MCTS (Open loop MCTS)
  - Keep implementing katago strategies (read appendix)
      - Variable board sizes
      - Use monte carlo graph search
- - Update model architecture
  - Adjust how/how much data is used for training
  - Test parameters
- - Stop tensorflow prints
+ - Add better prints/remove unnecessary prints
 
 **Areas of optimization:**
  - Generating move matrix
@@ -53,6 +51,8 @@ Data:
 
 2.2 - Changed policy size from (19, 25, 11) -> (27, 25, 11)
 
+2.5 - Added auxiliary height and holes targets
+
 Models:
  - 4.9 - Increased data window length
  - 5.0 - Faulty: Switched to S2 Ruleset: 
@@ -67,3 +67,5 @@ Models:
 
  - 5.7 - Works: Reverted back to 4.9, fixed flip color bug
  - 5.8 - Works: Changed policy size from (19, 25, 11) -> (27, 25, 11)
+
+ - 6.0 - Added auxiliary height and holes targets, added more piece processing, Added temperature (default 0.1), Removed random starting moves
