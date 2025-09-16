@@ -68,4 +68,4 @@ Models:
  - 5.7 - Works: Reverted back to 4.9, fixed flip color bug
  - 5.8 - Works: Changed policy size from (19, 25, 11) -> (27, 25, 11)
 
- - 6.0 - Added auxiliary height and holes targets, added more piece processing, Added temperature (default 0.1), Removed random starting moves
+ - 6.0 - Added auxiliary height and holes targets, added more piece processing, Added temperature (default 0.8, high for exploration) before policy pruning, changed CForcedPlayout from 2 -> 1, removed random starting moves
