@@ -71,4 +71,6 @@ Models:
  - 5.7 - Works: Reverted back to 4.9, fixed flip color bug
  - 5.8 - Works: Changed policy size from (19, 25, 11) -> (27, 25, 11)
 
- - 6.0 - Added auxiliary height and holes targets, added temperature (default 0.3) before policy pruning, changed CForcedPlayout from 2 -> 1, removed random starting moves, SETS_TO_TRAIN_WITH 10 -> 5
+Tried using auxiliary height and holes targets but seemed to hurt model
+
+ - 6.0 - Added auxiliary height and holes targets, added temperature (default 0.3) after policy pruning, changed CForcedPlayout from 2 -> 1, removed random starting moves, SETS_TO_TRAIN_WITH 10 -> 5
