@@ -66,7 +66,7 @@
 - **1.8** — No changes  
 - **2.0**
 - **2.2** — Changed policy size from `(19, 25, 11)` → `(27, 25, 11)`  
-- **2.5** — Added auxiliary height and holes targets  
+- **2.5** — Tested the model to make sure it works
 
 ---
 
@@ -76,4 +76,13 @@
   - Created `base_nn`, a copy of `alpha_same` but uses 1.7 policy size  
   - Switched networks: `alpha_same` → `base_nn`
 - **5.1 (Faulty)** — Fixed `flip_color` bug, removed policy from loss weights, turned off Dirichlet alpha, playout cap randomization, and forced policy target pruning
-- **5.2 (Faulty)** — Re-added policy to loss weights, turned on Dirichlet alpha, playout cap randomi
+- **5.2 (Faulty)** — Re-added policy to loss weights, turned on Dirichlet alpha, playout cap randomization, and forced policy target pruning
+- **5.3 (Faulty)** — Changed loss weights `[1, 1]` → `[1, 19/Policy size]`, changed Dirichlet alpha `0.003` → `0.0003`
+- **5.4 (Faulty)** — Changed `CPUCT` to `60` and dropout to `0.4`
+- **5.5 (Faulty)** — Changed dropout to `0.5`, policy weight to `0.02`, sets to train with to `2`, `CPUCT` to `1`, changed `CPUCT` formula
+- **5.7 (Works)** — Reverted back to `4.9`, fixed `flip_color` bug
+- **5.8 (Works)** — Changed policy size `(19, 25, 11)` → `(27, 25, 11)`
+
+**Note:** Tried using auxiliary height and holes targets, but they seemed to hurt model performance.
+  - **6.0** — Added auxiliary height and holes targets, added temperature (default `0.3`) after policy pruning, changed `CForcedPlayout` from `2` → `1`, removed random starting moves, `SETS_TO_TRAIN_WITH` `10` → `5`
+
