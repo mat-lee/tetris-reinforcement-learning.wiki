@@ -11,7 +11,8 @@
 
 ## ✅ Todo
 - Mark `iter` as debug
-- Rename architectures
+- Rename architectures 
+- Add startup.py for prints <br><br>
 - Figure out why policy seems piece-invariant
 - Fix reduction FPU if node is root and Dirichlet noise is on
 - Clean up code
