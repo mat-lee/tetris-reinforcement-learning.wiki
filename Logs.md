@@ -4,20 +4,24 @@
  - Check if number of games/learning rate matters
 
 **Todo:**
- - Add better naming of battle_networks
+ - Mark iter as debug
+ - Rename architectures
+
  - Figure out why policy seems piece invariant
- - Automatically remove ds store files
  - Fix reduction fpu if node is root and dirichlet noise is on
  - Clean up code
  - Add AI move visualization
  - Add chance nodes/address randomness in MCTS
  - Adjust how/how much data is used for training
- - Add better prints/remove unnecessary prints
  - Encoding garbage into the neural network/MCTS (Open loop MCTS)
  - Keep implementing katago strategies (read appendix)
      - Variable board sizes
      - Use monte carlo graph search
  - Finish pytorch merger, clean up merge code
+
+ - Add better prints/remove unnecessary prints
+ - Speed up code
+ - Automatically remove ds store files
 
  - Test parameters
  - Investigate loss
