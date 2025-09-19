@@ -6,6 +6,7 @@
 **Todo:**
  - Mark iter as debug
  - Rename architectures
+ - Add startup.py for stopping prints
 
  - Figure out why policy seems piece invariant
  - Fix reduction fpu if node is root and dirichlet noise is on
