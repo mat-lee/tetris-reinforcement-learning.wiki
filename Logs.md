@@ -25,7 +25,7 @@
   - Use Monte Carlo graph search
 - Finish PyTorch merger and clean up merge code
 - Add better prints / remove unnecessary prints
-- Speed up code
+- Speed up code <br><br>
 - Automatically remove `.DS_Store` files
 - Test parameters
 - Investigate loss
