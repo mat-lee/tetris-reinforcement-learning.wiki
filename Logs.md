@@ -84,5 +84,5 @@
 - **5.8 (Works)** — Changed policy size `(19, 25, 11)` → `(27, 25, 11)`
 
 **Note:** Tried using auxiliary height and holes targets, but they seemed to hurt model performance.
-  - **6.0** — Added auxiliary height and holes targets, added temperature (default `0.3`) after policy pruning, changed `CForcedPlayout` from `2` → `1`, removed random starting moves, `SETS_TO_TRAIN_WITH` `10` → `5`
+- (Faulty) Added auxiliary height and holes targets, added temperature (default `0.3`) after policy pruning, changed `CForcedPlayout` from `2` → `1`, removed random starting moves, `SETS_TO_TRAIN_WITH` `10` → `5`
 
