@@ -67,7 +67,7 @@
 - **2.0**
 - **2.2** — Changed policy size from `(19, 25, 11)` → `(27, 25, 11)`  
 - **2.5** — Tested the model to make sure it works
-- **2.6** - Temperature 0.0->0.1, CForcedPlayout 2->1, DIRICHLET_ALPHA 0.02->0.05
+- **2.6** - Temperature 0.0->0.1, CForcedPlayout 2->1, DIRICHLET_ALPHA 0.02->0.05, SETS_TO_TRAIN_WITH 10->5
 
 ---
 
