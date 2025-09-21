@@ -23,9 +23,9 @@
 - Keep implementing KataGo strategies (read appendix)
   - Variable board sizes  
   - Use Monte Carlo graph search
-- Finish PyTorch merger and clean up merge code
+- Finish PyTorch merger and clean up merge code<br><br>
 - Add better prints / remove unnecessary prints
-- Speed up code <br><br>
+- Speed up code
 - Automatically remove `.DS_Store` files
 - Test parameters
 - Investigate loss
