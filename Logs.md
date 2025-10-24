@@ -12,7 +12,8 @@
 ## ✅ Todo
 - Mark `iter` as debug
 - Rename architectures 
-- Add startup.py for prints <br><br>
+- Add startup.py for prints 
+- Elo system <br><br>
 - Figure out why policy seems piece-invariant
 - Investigate FPU
 - Clean up code
