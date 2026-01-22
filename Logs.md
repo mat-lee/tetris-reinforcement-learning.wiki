@@ -10,26 +10,29 @@
 ---
 
 ## ✅ Todo
+- Examine policy (lab)
+  - Figure out why policy seems piece-invariant<br><br>
 - Mark `iter` as debug
-- Rename architectures 
+- Rename architectures
+- Compare tensorflow/pytorch
 - Add startup.py for prints 
 - Elo system <br><br>
-- Figure out why policy seems piece-invariant
 - Investigate FPU
 - Clean up code
 - Add AI move visualization
-- Add chance nodes / address randomness in MCTS
+- Add chance nodes for garbage and queues / address randomness in MCTS
 - Adjust how and how much data is used for training
 - Avoid encoding garbage into the neural network / MCTS (open-loop MCTS)
 - Keep implementing KataGo strategies (read appendix)
   - Variable board sizes  
-  - Use Monte Carlo graph search
-- Finish PyTorch merger and clean up merge code<br><br>
+  - Use Monte Carlo graph search<br><br>
 - Add better prints / remove unnecessary prints
 - Speed up code
 - Automatically remove `.DS_Store` files
 - Test parameters
-- Investigate loss
+- Investigate loss<br><br>
+- Make website to play against bot
+  - Add difficulty level
 
 ---
 
