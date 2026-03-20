@@ -94,5 +94,7 @@
 
 - **6.0** Fixed Fpu logic and set FpuValue to 0.1
 
-- **Data V2.7** and **Model V6.0** Dirichlet Alpha `0.05` → `0.1`
+### Joint Versions
+- **Data V2.7** and **Model V6.0** Dirichlet Alpha 
+  -`0.05` → `0.1`
 
