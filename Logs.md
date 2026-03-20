@@ -96,5 +96,5 @@
 
 ### Joint Versions
 - **Data V2.7** and **Model V6.0**
-  - Dirichlet Alpha `0.05` → `0.1`
-
+  - `DIRICHLET_ALPHA` `0.05` → `0.1`
+  - `use_forced_playouts_and_policy_target_pruning` `True` → `False
