@@ -73,10 +73,6 @@
 - **2.5** — Tested the model to make sure it works
 - **2.6** - Temperature 0.0 -> 0.1, CForcedPlayout 2 -> 1, DIRICHLET_ALPHA 0.02 -> 0.05, SETS_TO_TRAIN_WITH 10 -> 5
 - **2.7** Fixed Fpu logic and set FpuValue to 0.1
-- **2.8**
-  - `DIRICHLET_ALPHA`: `0.05` → `0.1`
-  - `use_forced_playouts_and_policy_target_pruning`: `True` → `False`
-  - `max_iter`: `160` → `400`
 
 ---
 
@@ -99,3 +95,7 @@
 - **6.0** Fixed Fpu logic and set FpuValue to 0.1
 
 ### Joint Versions
+- **Data V2.7** and **Model V6.0**
+  - `DIRICHLET_ALPHA`: `0.05` → `0.1`
+  - `use_forced_playouts_and_policy_target_pruning`: `True` → `False`
+  - `max_iter`: `160` → `400`
