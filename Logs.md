@@ -94,8 +94,7 @@
 
 - **6.0** Fixed Fpu logic and set FpuValue to 0.1
 
-### Joint Versions
-- **Data V2.7** and **Model V6.0**
+- **Data V2.7 -> V2.8** | **Model V6.0**
   - `DIRICHLET_ALPHA`: `0.05` → `0.1`
   - `use_forced_playouts_and_policy_target_pruning`: `True` → `False`
   - `max_iter`: `160` → `400`
