@@ -10,6 +10,9 @@
 ---
 
 ## ✅ Todo
+- Batch Games
+- Test pytorch vs keras
+- Determine how to scale models effectively on my macbook
 - Examine policy (lab)
   - Figure out why policy seems piece-invariant<br><br>
 - Mark `iter` as debug
