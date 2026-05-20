@@ -10,6 +10,7 @@
 ---
 
 ## ✅ Todo
+- Consider hashing small board chunks to find possible moves
 - Batch Games
 - Test pytorch vs keras
 - Determine how to scale models effectively on my macbook
