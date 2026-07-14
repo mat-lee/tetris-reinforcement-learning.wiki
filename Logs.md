@@ -103,4 +103,4 @@
 - **Data V2.7 -> V3.0** | **Model V7.0**
   - `DIRICHLET_ALPHA`: `0.05` → `0.1`
   - `use_forced_playouts_and_policy_target_pruning`: `True` → `False`
-  - Fixed bugs with garbage sending
+  - Fixed garbage logic
