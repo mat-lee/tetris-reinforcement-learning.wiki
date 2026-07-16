@@ -104,3 +104,4 @@
   - `DIRICHLET_ALPHA`: `0.05` → `0.1`
   - `use_forced_playouts_and_policy_target_pruning`: `True` → `False`
   - Fixed garbage logic
+  - Updated model from `alphasame` to `auxresnet`
