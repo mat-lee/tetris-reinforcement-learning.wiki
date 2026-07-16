@@ -101,6 +101,7 @@
 ----
 
 - **Data V2.7 -> V3.0** | **Model V7.0**
+  - `max_iter`: `160` → `400`
   - `DIRICHLET_ALPHA`: `0.05` → `0.1`
   - `use_forced_playouts_and_policy_target_pruning`: `True` → `False`
   - Updated model from `alphasame` to `auxresnet`
