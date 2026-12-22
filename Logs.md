@@ -106,3 +106,5 @@
   - `use_forced_playouts_and_policy_target_pruning`: `True` → `False`
   - Updated model from `alphasame` to `auxresnet`
   - Fixed garbage logic
+  - Updated board size from '26 x 10' to '40 x 10'
+  - Updated policy shape from '(27, 25, 11)' to '(27, 40, 10)'
