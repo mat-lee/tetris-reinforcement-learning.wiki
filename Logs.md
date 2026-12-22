@@ -108,3 +108,4 @@
   - Fixed garbage logic
   - Updated board size from `26 x 10` to `40 x 10`
   - Updated policy shape from `(27, 25, 11)` to `(27, 40, 10)`
+  - Added auxiliary targets: `board height` and `holes`
